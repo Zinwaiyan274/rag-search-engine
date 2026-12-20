@@ -1,5 +1,5 @@
 # RAG Search Engine
-
+## Still working not finish yet
 A command-line search engine for a movie dataset. It currently does keyword search over movie titles. It is meant to grow into a retrieval-augmented generation (RAG) pipeline.
 
 ## Requirements
